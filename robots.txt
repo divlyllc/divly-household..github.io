@@ -1,4 +1,4 @@
-# Divly — divly.co
+# Divly (divly.co)
 # Allow all classic crawlers AND AI answer-engine crawlers (GEO).
 User-agent: *
 Allow: /
